@@ -2,7 +2,7 @@
 
 Thanks for your interest in roundup.
 
-The homepage for this project is httpss://www.roundup-tracker.org.
+The homepage for this project is https://www.roundup-tracker.org.
 
 ## Wiki
 
