@@ -2,7 +2,7 @@
 
 Thanks for your interest in roundup.
 
-The homepage for this project is http://www.roundup-tracker.org.
+The homepage for this project is httpss://www.roundup-tracker.org.
 
 ## Wiki
 
@@ -21,7 +21,7 @@ The mailing lists for roundup is where most development and support discussions 
   * roundup-users at lists.sourceforge dot net is used for support
   * roundup-devel at lists dot sourceforge.net
 
-You can sign up for these lists by following the links at http://www.roundup-tracker.org/contact.html.
+You can sign up for these lists by following the links at https://www.roundup-tracker.org/contact.html.
 One off emails to the list without signing up are possible but we request you do sign up to make it
 easier for us to help you as well as give you the ability to see announcements and help the community.
 
@@ -29,7 +29,7 @@ easier for us to help you as well as give you the ability to see announcements a
 You can submit pull requests here, but please followup with email to the roundup-devel list as only
 a few of the roundup developers actually have accounts here. We use GitHub mostly for the CI pipeline.
 Actual development is tracked using mercurial. You can get the details
-from http://www.roundup-tracker.org/code.html.
+from https://www.roundup-tracker.org/code.html.
 
 # About Roundup
 
