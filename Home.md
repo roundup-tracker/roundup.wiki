@@ -48,9 +48,9 @@ Roundup manages a number of issues (with flexible properties such as
 The system facilitates communication among the participants by managing
 discussions and notifying interested parties when issues are edited. One of
 the major design goals for Roundup that it be simple to get going. Roundup
-is therefore usable "out of the box" with any Python 2.7.2+ (or 3.4+ if
-you are using one of the 2.0 pre-releases) installation. It doesn't even
-need to be "installed" to be operational, though an install script is provided.
+is therefore usable "out of the box" with any Python 2.7.2+ or 3.4+ installation.
+It doesn't even need to be "installed" to be operational, though an install script
+is provided.
 
 It comes with five issue tracker templates
 
