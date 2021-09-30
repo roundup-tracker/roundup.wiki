@@ -10,9 +10,9 @@ Don't use this wiki. The roundup wiki is hosted at: https://wiki.roundup-tracker
 
 ## Reporting issues
 
-We don't use GitHub issues. Roundup is software to develop a tracker. So we use it for tracking issues with roundup. We like to eat our own dogfood. You can find it at:
+We don't use GitHub issues. Roundup is software to develop a tracker. So we use it for tracking issues with roundup. We like to eat our own dogfood. You can find it at: https://issues.roundup-tracker.org/.
 
-    https://issues.roundup-tracker.org/
+If you are interested in HacktoberFest, [look for issues for new developers](https://issues.roundup-tracker.org/issue?%40search_text=&title=&%40columns=title&id=&%40columns=id&creation=&creator=&activity=&%40columns=activity&%40sort=activity&actor=&nosy=&type=&components=&versions=&dependencies=&assignee=&keywords=15&priority=&%40group=priority&status=-1%2C1%2C2&%40columns=status&resolution=&%40pagesize=50&%40startwith=0&%40queryname=&%40old-queryname=&%40template=index%7Csearch&%40action=search) in the Roundup issue tracker.
 
 ## Support
 
